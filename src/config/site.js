@@ -68,7 +68,7 @@ export const site = {
       featured: false,
       badge: '',
       // Checkout Braip — links oficiais de campanha (CPA). Não altere as URLs.
-      checkoutUrl: env.VITE_CHECKOUT_INDIVIDUAL || 'https://ev.braip.com/campanhas/cpa/cam91z89o',
+      checkoutUrl: env.VITE_CHECKOUT_INDIVIDUAL || 'https://ev.braip.com/campanhas/cpa/cam8m28x8',
     },
     {
       id: 'familia',
@@ -79,7 +79,7 @@ export const site = {
       screens: 2,
       featured: true,
       badge: 'MAIS ESCOLHIDO',
-      checkoutUrl: env.VITE_CHECKOUT_FAMILIA || 'https://ev.braip.com/campanhas/cpa/came0o29l',
+      checkoutUrl: env.VITE_CHECKOUT_FAMILIA || 'https://ev.braip.com/campanhas/cpa/camm7l1p5',
     },
     {
       id: 'premium',
@@ -90,7 +90,7 @@ export const site = {
       screens: 3,
       featured: false,
       badge: '',
-      checkoutUrl: env.VITE_CHECKOUT_PREMIUM || 'https://ev.braip.com/campanhas/cpa/cam0m2xyk',
+      checkoutUrl: env.VITE_CHECKOUT_PREMIUM || 'https://ev.braip.com/campanhas/cpa/camgmdg67',
     },
   ],
 

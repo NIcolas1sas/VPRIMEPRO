@@ -13,7 +13,7 @@
  */
 return [
     // Meta
-    'META_PIXEL_ID'          => '1461637372773478',
+    'META_PIXEL_ID'          => '1823536192029198',
     'META_CAPI_ACCESS_TOKEN' => 'COLE_AQUI_O_TOKEN_DA_API_DE_CONVERSOES',
     'META_GRAPH_VERSION'     => 'v26.0',
     'META_TEST_EVENT_CODE'   => '', // ex.: 'TEST12345' durante os testes; deixe vazio em produção

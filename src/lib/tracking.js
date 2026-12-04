@@ -17,7 +17,7 @@ import { site } from '../config/site.js';
 const env = import.meta.env;
 
 export const tracking = {
-  pixelId: env.VITE_META_PIXEL_ID || '1461637372773478',
+  pixelId: env.VITE_META_PIXEL_ID || '1823536192029198',
   // Endpoint PHP na Hostinger. Em "npm run dev" não há PHP: o envio ao servidor é ignorado.
   capiEndpoint: env.VITE_META_CAPI_ENDPOINT || '/api/meta-event.php',
   capiEnabled: env.VITE_META_CAPI_ENABLED ? env.VITE_META_CAPI_ENABLED !== 'false' : !env.DEV,
