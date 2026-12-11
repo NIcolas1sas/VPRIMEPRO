@@ -30,7 +30,7 @@ function vp_config(string $key, $default = null)
     static $cfg = null;
     if ($cfg === null) {
         $cfg = [
-            'META_PIXEL_ID'           => '1823536192029198',
+            'META_PIXEL_ID'           => '2226785608215229',
             'META_CAPI_ACCESS_TOKEN'  => '',
             'META_GRAPH_VERSION'      => 'v26.0',
             'META_TEST_EVENT_CODE'    => '',          // ex.: TEST12345 (só durante testes)

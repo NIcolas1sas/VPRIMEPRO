@@ -71,7 +71,7 @@ O site é uma página única com âncoras (`#planos`, `#duvidas`…): não há r
 | Comparação de plataformas | `src/config/comparison.js` |
 | Capas e categorias | `src/config/catalog.js`, `src/config/categories.js` |
 | Cards da seção 3 | `src/config/features.js` |
-| Meta Pixel (navegador) | `src/lib/tracking.js` (ID `1823536192029198`) |
+| Meta Pixel (navegador) | `src/lib/tracking.js` (ID `2226785608215229`) |
 | Backend PHP (planos ↔ códigos da Braip) | `public/api/lib/bootstrap.php` → `vp_plans()` |
 
 Variáveis opcionais do build (arquivo `.env`, copie de `.env.example`): WhatsApp, e-mail de suporte,
